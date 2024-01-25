@@ -91,11 +91,11 @@ make release TAG=0.0.1
 
 共同的规范可以显著的增加开发效率
 
-[命名规范](./docs/命名规范.md)
+[项目规范](https://github.com/yahuian/dog/wiki/%E9%A1%B9%E7%9B%AE%E8%A7%84%E8%8C%83)
 
-[MySQL 设计](./sql/README.md)
+[MySQL 设计](https://github.com/yahuian/dog/wiki/MySQL%E8%AE%BE%E8%AE%A1)
 
-[API 设计](./api/README.md)
+[API 设计](https://github.com/yahuian/dog/wiki/API%E8%AE%BE%E8%AE%A1)
 
-[状态码 & 错误处理](./errcode/README.md)
+[状态码 & 错误处理](https://github.com/yahuian/dog/wiki/%E9%94%99%E8%AF%AF%E5%A4%84%E7%90%86)
 
