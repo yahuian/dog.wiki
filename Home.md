@@ -66,6 +66,7 @@ go run cmd/dog/main.go -p_name=user -m_name=User
 swag init
 
 # 启动
+# 由于 swag init --parseDependency 比较慢，所以在 air 中没有执行，如果 api 文件有修改，手动执行一次即可
 # .air.toml bin = "./tmp/main -config=config/config.yaml" 可以指定配置文件
 air
 ```
