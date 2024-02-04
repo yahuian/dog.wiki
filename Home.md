@@ -13,6 +13,7 @@
 - 参数校验：[validator](https://github.com/go-playground/validator)
 - API文档：[gin-swagger](https://github.com/swaggo/gin-swagger)
 - 热重载：[air](https://github.com/cosmtrek/air)
+- 数据转化：[copier](https://github.com/jinzhu/copier)
 - 工具包：[gox](https://github.com/yahuian/gox)
 
 ## 代码结构
