@@ -2,7 +2,13 @@
 
 🐶 一个集成了众多社区优秀组件的 Go Web API 开发模板，简洁、高效、自由
 
-**注意：本项目重在学习交流，目前未经历过大型系统的实战**
+## 开发背景
+
+刚入门 go web 开发时，使用 gin 快速上手，然后不断的各种找组件（日志、配置、ORM等等），玩的不亦乐乎
+
+后续感觉每次写新项目自己组装有点麻烦，遂尝试了 [beego](https://github.com/beego/beego) 以及 [goframe](https://github.com/gogf/gf) 框架，使用了一段时间后，终究感觉不太自由
+
+于是就开发了这个模板，简洁自由，无过度封装
 
 ## 集成组件
 
@@ -10,10 +16,7 @@
 - ORM：[gorm](https://github.com/go-gorm/gorm)
 - 配置：[viper](https://github.com/spf13/viper)
 - 日志：[zap](https://github.com/uber-go/zap/blob/master)
-- 参数校验：[validator](https://github.com/go-playground/validator)
 - API文档：[gin-swagger](https://github.com/swaggo/gin-swagger)
-- 热重载：[air](https://github.com/cosmtrek/air)
-- 工具包：[gox](https://github.com/yahuian/gox)
 
 ## 代码结构
 
@@ -79,11 +82,3 @@ IMAGE="your image name"
 
 make release TAG=0.0.1
 ```
-
-## 开发背景
-
-刚入门 go web 开发时，使用 gin 快速上手，然后不断的各种找组件（日志、配置、ORM等等），玩的不亦乐乎
-
-后续感觉每次写新项目自己组装有点麻烦，遂尝试了 [beego](https://github.com/beego/beego) 以及 [goframe](https://github.com/gogf/gf) 框架，使用了一段时间后，终究感觉不太自由
-
-于是决定开发了这个模板，并且加入了一些自动化工具，融合了一些业务场景，在兼顾高效的同时，又提供了高度的自由
