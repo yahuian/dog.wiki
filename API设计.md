@@ -68,5 +68,6 @@ type ListIn struct {
 }
 ```
 
+注意需要使用 `swag init --collectionFormat=multi` 来生成
 
 
