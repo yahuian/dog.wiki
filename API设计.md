@@ -49,3 +49,24 @@ DELETE /user
 停止任务 POST /task/stop
 问题置顶 POST /task/top
 ```
+
+### 数组参数的命名
+
+query 查询的参数前端传递方法 `?id=1&id=2&id=3` 所以后端接收命名也为单数形式，如：
+
+```go
+type ListIn struct {
+	ID []uint `form:"id"`
+}
+```
+
+body 参数的话，直接用复数形式 ids
+
+```go
+type ListIn struct {
+	IDS []uint `json:"ids"`
+}
+```
+
+
+
